@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fbc2eb" />
+            <stop offset="100%" stop-color="#a6c1ee" />
+        </linearGradient>
+        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+    </defs>
+    
+    <!-- Dark rounded background to match the website theme -->
+    <rect width="100" height="100" rx="24" fill="#0f172a" stroke="#ffffff" stroke-width="2" stroke-opacity="0.1"/>
+    
+    <!-- Glowing Infinity Symbol -->
+    <g filter="url(#glow)">
+        <path d="M 30 40 
+                 A 12 12 0 1 0 30 60 
+                 C 45 60 55 40 70 40 
+                 A 12 12 0 1 1 70 60 
+                 C 55 60 45 40 30 40 Z" 
+              fill="none" 
+              stroke="url(#grad)" 
+              stroke-width="8" 
+              stroke-linecap="round" />
+    </g>
+</svg>
